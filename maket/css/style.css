@@ -1,0 +1,60 @@
+body{background-color: rgb(216, 159, 216);}
+.shapka, .header, .main, .footer{
+width: 1200px;
+margin: 0 auto;
+margin-bottom: 30px;
+}
+
+ .shapka, .footer, .mainmenu, .serch, .maincontent, .rightmenu, .slider, .privilege, .calendar, .footer{
+display: flex;
+align-items: center;
+justify-content: center;
+}
+
+.shapka{
+height: 140px;
+background-color: purple;
+}
+
+.header{
+display: flex;
+justify-content:space-between ;
+}
+.mainmenu{
+height: 100px;
+width: 68%;
+background-color: purple;
+}
+.serch{
+height: 100px;
+width: 30%;
+background-color: purple;
+}
+
+.main{
+    display: flex;
+    justify-content: space-between;
+}
+.maincontent{
+height: 1000px;
+width: 68%;
+background-color: purple;
+}
+.sidecontant{
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.rightmenu , .slider , .privilege , .calendar{
+height: 240px;
+background-color: purple;
+}
+
+.footer{
+height: 240px;
+background-color: purple;
+}
+
+
+
